@@ -7,13 +7,15 @@
 >Dizinin altındaki tüm dosyaları seçmek için x yerine *.* koyulabilir.
 3. **git commit -m "*x*"**
 >x = eklemek istediğiniz yorum(zorunlu değil).
-4. **git push -u origin master**
+4. **git remote add origin https://github.com/x**
+>x = github'ın size verdiği adres
+5. **git push -u origin master**
 >Gönderme komutu.
 
 
 # Github'tan bir dosya indirmek için yaptığım tek komut:
-1. **git clone**
->ve sonrasına urlsini girin.
+1. **git clone** ***x***
+>x = indireceğiniz yerin sitesi.
 
 
 # Github'a gönderdiğimiz kodu güncellemek için:
@@ -35,7 +37,7 @@
 1. Git bash'a girin 
 2. **ssh** **``pi@192.168.x.x``**
 >x yerine ip adresi her neyse.
-3- Sonra passaword kısmına pi'ın şifresini girin
+3. **Sonra passaword kısmına pi'ın şifresini girin**
 
 
 
